@@ -1,7 +1,18 @@
-# DRAFT copied from CLAUDE.md rule 1. Not in force until a person fills in approved_by.
+# DRAFT copied from CLAUDE.md rule 1. The lists are not in force until a person fills in
+# approved_by. Each exception carries its own approval.
 approved_by: null
 approved_on: null
 allowed: [MIT, BSD-2-Clause, BSD-3-Clause, Apache-2.0, ISC, PSF-2.0, PostgreSQL]
 denied: [GPL, AGPL, non-commercial, research-only]
 # Only a person adds an exception: {package, licence, reason, approved_by, approved_on}
-exceptions: []
+exceptions:
+  - package: numpy
+    licence: BSD-3-Clause
+    covers:
+      # Files bundled in the Linux wheel, checked in version 2.2.6
+      - {file: libgfortran, licence: GPL-3.0-with-GCC-exception}
+      - {file: libquadmath, licence: LGPL-2.1-or-later}
+    condition: Used unmodified, as published on PyPI.
+    reason: The matcher's language model, training, export and the inference service need it.
+    approved_by: Repository owner (GitHub SirimalBro)
+    approved_on: 2027-01-01

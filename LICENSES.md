@@ -10,9 +10,12 @@ Every package and pretrained checkpoint, recorded before it is used (CLAUDE.md, 
 | packaging | pulled in by pytest | Apache-2.0 or BSD-2-Clause | tests only | 2027-01-01 |
 | Pygments | pulled in by pytest | BSD-2-Clause | tests only | 2027-01-01 |
 
-## Needs a decision
+## Approved exceptions
 
-numpy is BSD-3-Clause, but its Linux wheel bundles GCC runtime libraries: libgfortran
-(GPL-3.0 with the GCC runtime exception) and libquadmath (LGPL-2.1). The policy allows
-these only as a named exception added by a person. The evaluation harness does not use
-numpy. Training, export and the inference service will need it.
+**numpy** (BSD-3-Clause). Its Linux wheel bundles two GCC runtime libraries: libgfortran
+(GPL-3.0 with the GCC runtime exception) and libquadmath (LGPL-2.1 or later). The repository
+owner approved it on 2027-01-01, for use unmodified. See `licence_policy.yaml`.
+
+Nothing in the repository uses numpy yet. Add it to the table above, with its version, when
+something does. If we ever ship the wheel to others, such as inside a container image, check
+what notices and source offers those two licences ask for.
