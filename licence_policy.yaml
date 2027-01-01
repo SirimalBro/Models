@@ -1,0 +1,7 @@
+# DRAFT copied from CLAUDE.md rule 1. Not in force until a person fills in approved_by.
+approved_by: null
+approved_on: null
+allowed: [MIT, BSD-2-Clause, BSD-3-Clause, Apache-2.0, ISC, PSF-2.0, PostgreSQL]
+denied: [GPL, AGPL, non-commercial, research-only]
+# Only a person adds an exception: {package, licence, reason, approved_by, approved_on}
+exceptions: []

@@ -1,0 +1,14 @@
+# Changes go through ConfigGuard, with an actor and a reason (CLAUDE.md, rule 5).
+version: 1
+
+evaluation:
+  score_floor: 0.05        # raw detections are stored from this score up
+  match_iou: 0.3           # a labelled box counts as found at this overlap
+  ap_iou: 0.5              # AP50, for reference only
+  bootstrap_resamples: 1000
+  bootstrap_seed: 20270101
+  calibration_bins: 10
+
+# One entry per catalogue class id. Empty until the catalogue exists. Shape:
+#   <class id>: {name: <catalogue name>, threshold: <0 to 1>, enabled: false}
+classes: {}
