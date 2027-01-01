@@ -3,8 +3,9 @@
 Suggests defects on building-inspection photos and drafts hedged report text. The rules
 for this repository are in [CLAUDE.md](CLAUDE.md).
 
-Built so far: the evaluation harness and promotion gate. There is no detector, catalogue,
-matcher, standards library or app yet.
+Built so far: the evaluation harness and promotion gate, and a draft defect catalogue that
+a senior inspector has not checked yet. There is no detector, matcher, standards library or
+app yet.
 
 ## Set up
 
@@ -59,3 +60,16 @@ file each time: the reuse rules depend on it.
 - The gate measures false suggestions only on golden jobs marked `random`.
 - Intervals resample whole jobs. When every job gives the same result, such as no false
   suggestions at all, the bound shows no uncertainty. Reports mark this with an asterisk.
+
+## Defect catalogue (draft)
+
+- `catalogue/data/defects.yaml`: 107 draft defects in 19 areas, each with a judgement of
+  whether a photo can show it.
+- `catalogue/data/checklist_map.csv`: the 508 checklist items in the stage and handover
+  templates, each linked to the defects it may mean. `kind` is `one`, `choose` (the inspector
+  picks), `broad` (a room or trade) or `progress` (not a defect).
+
+Both are drafts. `inspection_assistant.catalogue` maps an item to a defect only when a person
+has approved the catalogue and checked that row. The items came from
+`tools/extract_checklist.py`, which reads headings only. The templates themselves stay out of
+this repository, because they hold names and contact details.
