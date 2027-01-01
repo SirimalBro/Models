@@ -1,0 +1,158 @@
+# DRAFT defect catalogue, built from the checklist headings in the Nov 2026 office
+# templates. A senior inspector must check it. Ids may change until approved_by is filled
+# in, and never after that.
+#
+# photo: how far a photo alone can show the defect (a draft judgement)
+#   good      usually visible in a normal photo
+#   limited   visible only with the right angle, distance or access
+#   geometry  plumb, alignment or gaps: show an indicator and ask for an on-site check
+#   check     needs a measurement or the plans, so not a photo suggestion
+approved_by: null
+approved_on: null
+
+defects:
+
+  # Site and safety
+  - {id: D001, area: "Site and safety", name: "Builder's sign missing or incomplete", photo: good}
+  - {id: D002, area: "Site and safety", name: "Security fencing down or missing", photo: good}
+  - {id: D003, area: "Site and safety", name: "Rubbish or debris on site", photo: good}
+  - {id: D004, area: "Site and safety", name: "Kerb, footpath or crossover damage", photo: good}
+
+  # Setout and footings
+  - {id: D005, area: "Setout and footings", name: "Setback differs from plan", photo: check}
+  - {id: D006, area: "Setout and footings", name: "Formwork bowed or loose", photo: limited}
+  - {id: D007, area: "Setout and footings", name: "Footing depth or water in footings", photo: limited}
+  - {id: D008, area: "Setout and footings", name: "Under-slab membrane torn, unlapped or unsealed", photo: good}
+  - {id: D009, area: "Setout and footings", name: "Reinforcement misplaced, damaged or short of cover", photo: limited}
+  - {id: D010, area: "Setout and footings", name: "Waffle pod damaged or out of position", photo: good}
+
+  # Slab
+  - {id: D011, area: "Slab", name: "Slab cracking", photo: good}
+  - {id: D012, area: "Slab", name: "Slab surface uneven or out of level", photo: check}
+  - {id: D013, area: "Slab", name: "Slab edge honeycombed, chipped or spalled", photo: good}
+  - {id: D014, area: "Slab", name: "Membrane not turned up or not visible at slab edge", photo: good}
+  - {id: D015, area: "Slab", name: "Slab dimensions or step-down differ from plan", photo: check}
+  - {id: D016, area: "Slab", name: "Pipe or service penetration misplaced or uncapped", photo: limited}
+  - {id: D017, area: "Slab", name: "Termite barrier or collar missing or damaged", photo: good}
+
+  # Drainage and ground
+  - {id: D018, area: "Drainage and ground", name: "Ground falls toward building or water ponding", photo: limited}
+  - {id: D019, area: "Drainage and ground", name: "Stormwater or subsoil drain missing, blocked or disconnected", photo: limited}
+  - {id: D020, area: "Drainage and ground", name: "Retaining wall missing, leaning or cracked", photo: good}
+
+  # Roof frame
+  - {id: D021, area: "Roof frame", name: "Truss damaged, misaligned or out of plumb", photo: geometry}
+  - {id: D022, area: "Roof frame", name: "Truss or rafter fixing missing", photo: limited}
+  - {id: D023, area: "Roof frame", name: "Tie-down strap or bolt missing or poorly nailed", photo: geometry}
+  - {id: D024, area: "Roof frame", name: "Strut, strutting beam or underpurlin out of position", photo: check}
+  - {id: D025, area: "Roof frame", name: "Party or parapet wall fire barrier incomplete", photo: limited}
+
+  # Wall and floor frame
+  - {id: D026, area: "Wall and floor frame", name: "Stud bowed, split, notched or out of plumb", photo: geometry}
+  - {id: D027, area: "Wall and floor frame", name: "Plate damaged, overhanging or poorly fixed", photo: limited}
+  - {id: D028, area: "Wall and floor frame", name: "Packing missing or excessive", photo: geometry}
+  - {id: D029, area: "Wall and floor frame", name: "Nogging or blocking missing", photo: good}
+  - {id: D030, area: "Wall and floor frame", name: "Bracing missing, damaged or under-nailed", photo: good}
+  - {id: D031, area: "Wall and floor frame", name: "Beam, bearer, joist or lintel damaged or poorly supported", photo: limited}
+  - {id: D032, area: "Wall and floor frame", name: "Frame cut or damaged by other trades", photo: good}
+  - {id: D033, area: "Wall and floor frame", name: "Steelwork fixing, weld or coating incomplete", photo: limited}
+  - {id: D034, area: "Wall and floor frame", name: "Frame fixing missing", photo: limited}
+  - {id: D035, area: "Wall and floor frame", name: "Floor sheet lifting, peaking or poorly fixed", photo: check}
+
+  # Wrap and insulation
+  - {id: D036, area: "Wrap and insulation", name: "Wall wrap torn, unlapped or untaped", photo: good}
+  - {id: D037, area: "Wrap and insulation", name: "Insulation missing, compressed or displaced", photo: good}
+
+  # Brickwork
+  - {id: D038, area: "Brickwork", name: "Cracking in brickwork or blockwork", photo: good}
+  - {id: D039, area: "Brickwork", name: "Brickwork out of plumb, bowed or out of line", photo: check}
+  - {id: D040, area: "Brickwork", name: "Brick chipped, badly cut or stained", photo: good}
+  - {id: D041, area: "Brickwork", name: "Mortar joint missing, cracked, soft or uneven", photo: good}
+  - {id: D042, area: "Brickwork", name: "Articulation or expansion joint missing or unsealed", photo: good}
+  - {id: D043, area: "Brickwork", name: "Weep hole blocked or missing", photo: good}
+  - {id: D044, area: "Brickwork", name: "Damp-proof course or cavity flashing missing or bridged", photo: limited}
+  - {id: D045, area: "Brickwork", name: "Lintel rusted, displaced or short-bearing", photo: limited}
+  - {id: D046, area: "Brickwork", name: "Brick overhangs slab or sill out of tolerance", photo: check}
+  - {id: D047, area: "Brickwork", name: "Brick tie, reinforcement or tie-down missing", photo: check}
+
+  # Cladding and render
+  - {id: D048, area: "Cladding and render", name: "Render cracked, loose or incomplete", photo: good}
+  - {id: D049, area: "Cladding and render", name: "Aerated concrete panel cracked, chipped or out of line", photo: good}
+  - {id: D050, area: "Cladding and render", name: "Cladding board damaged, loose or out of line", photo: good}
+  - {id: D051, area: "Cladding and render", name: "Cladding joint open, unsealed or unpainted", photo: good}
+  - {id: D052, area: "Cladding and render", name: "Service penetration through wall not sealed", photo: good}
+  - {id: D053, area: "Cladding and render", name: "Timber decayed or paint peeling", photo: good}
+
+  # Roof covering
+  - {id: D054, area: "Roof covering", name: "Roof tile cracked, broken or displaced", photo: good}
+  - {id: D055, area: "Roof covering", name: "Ridge, hip or verge capping loose or pointing missing", photo: good}
+  - {id: D056, area: "Roof covering", name: "Metal roof sheet dented, scratched or poorly lapped", photo: good}
+  - {id: D057, area: "Roof covering", name: "Roof screw missing, misaligned or washer damaged", photo: limited}
+  - {id: D058, area: "Roof covering", name: "Metal swarf left on roof", photo: good}
+  - {id: D059, area: "Roof covering", name: "Roof line uneven or fall inadequate", photo: check}
+  - {id: D060, area: "Roof covering", name: "Flashing missing, lifted or unsealed", photo: good}
+  - {id: D061, area: "Roof covering", name: "Roof penetration or skylight not flashed", photo: good}
+  - {id: D062, area: "Roof covering", name: "Valley blocked, rusted or tiles poorly cut", photo: good}
+
+  # Gutters and eaves
+  - {id: D063, area: "Gutters and eaves", name: "Gutter holding water or fall inadequate", photo: good}
+  - {id: D064, area: "Gutters and eaves", name: "Gutter debris or blockage", photo: good}
+  - {id: D065, area: "Gutters and eaves", name: "Gutter rusted, loose or joint leaking", photo: good}
+  - {id: D066, area: "Gutters and eaves", name: "Downpipe missing, loose or disconnected", photo: good}
+  - {id: D067, area: "Gutters and eaves", name: "Fascia or barge bowed, rusted or unsecured", photo: good}
+  - {id: D068, area: "Gutters and eaves", name: "Eave lining missing, cracked or stained", photo: good}
+
+  # Windows and doors
+  - {id: D069, area: "Windows and doors", name: "Window out of level, out of square or poorly packed", photo: geometry}
+  - {id: D070, area: "Windows and doors", name: "Glass or window frame scratched, cracked or damaged", photo: good}
+  - {id: D071, area: "Windows and doors", name: "Window or door flashing or sill tray missing", photo: good}
+  - {id: D072, area: "Windows and doors", name: "Window or door differs from plan", photo: check}
+  - {id: D073, area: "Windows and doors", name: "Door binding, warped or poorly hung", photo: limited}
+  - {id: D074, area: "Windows and doors", name: "Door or door frame damaged or out of plumb", photo: good}
+  - {id: D075, area: "Windows and doors", name: "Flyscreen missing or damaged", photo: good}
+
+  # Plaster and linings
+  - {id: D076, area: "Plaster and linings", name: "Plaster crack or visible joint", photo: good}
+  - {id: D077, area: "Plaster and linings", name: "Cornice cracked, separated or uneven", photo: good}
+  - {id: D078, area: "Plaster and linings", name: "Wall, ceiling or bulkhead bowed or out of plumb", photo: check}
+  - {id: D079, area: "Plaster and linings", name: "Water stain or mould on ceiling or wall", photo: good}
+  - {id: D080, area: "Plaster and linings", name: "Skirting or architrave gap or damage", photo: good}
+  - {id: D081, area: "Plaster and linings", name: "Paint run, patchy coverage or missed area", photo: limited}
+  - {id: D082, area: "Plaster and linings", name: "Sealant gap missing or cracked", photo: good}
+
+  # Joinery and floors
+  - {id: D083, area: "Joinery and floors", name: "Cabinet door or drawer misaligned or damaged", photo: good}
+  - {id: D084, area: "Joinery and floors", name: "Benchtop or vanity chipped, scratched or stained", photo: good}
+  - {id: D085, area: "Joinery and floors", name: "Floor covering damaged, lifting or uneven", photo: good}
+  - {id: D086, area: "Joinery and floors", name: "Appliance space differs from plan", photo: check}
+
+  # Wet areas
+  - {id: D087, area: "Wet areas", name: "Membrane missing, damaged or short of required height", photo: limited}
+  - {id: D088, area: "Wet areas", name: "Waterstop missing or misplaced", photo: limited}
+  - {id: D089, area: "Wet areas", name: "Wet area or balcony fall away from drain", photo: check}
+  - {id: D090, area: "Wet areas", name: "Floor waste blocked, damaged or misaligned", photo: limited}
+  - {id: D091, area: "Wet areas", name: "Door hob flashing or seal missing at balcony", photo: good}
+  - {id: D092, area: "Wet areas", name: "Shower screen loose or unsealed", photo: limited}
+
+  # Tiling
+  - {id: D093, area: "Tiling", name: "Tile cracked, chipped or loose", photo: good}
+  - {id: D094, area: "Tiling", name: "Tile lippage or uneven joint", photo: check}
+  - {id: D095, area: "Tiling", name: "Grout missing, cracked or stained", photo: good}
+
+  # Stairs and barriers
+  - {id: D096, area: "Stairs and barriers", name: "Handrail or balustrade missing, loose or low", photo: limited}
+  - {id: D097, area: "Stairs and barriers", name: "Stair riser or tread uneven", photo: check}
+  - {id: D098, area: "Stairs and barriers", name: "Window opening not restricted", photo: limited}
+  - {id: D099, area: "Stairs and barriers", name: "Pool barrier gate or fence incomplete", photo: limited}
+
+  # Paving and structures
+  - {id: D100, area: "Paving and structures", name: "Driveway or paving cracked or chipped", photo: good}
+  - {id: D101, area: "Paving and structures", name: "Paving sunken or trip edge", photo: good}
+  - {id: D102, area: "Paving and structures", name: "Fence leaning, damaged or missing palings", photo: good}
+  - {id: D103, area: "Paving and structures", name: "Deck, verandah or pergola decayed, loose or sagging", photo: limited}
+
+  # Services
+  - {id: D104, area: "Services", name: "Pipe damaged, loose or uncapped", photo: limited}
+  - {id: D105, area: "Services", name: "Cable or pipe crossing too close or unfixed", photo: check}
+  - {id: D106, area: "Services", name: "Outlet, switch or point missing or misplaced", photo: limited}
+  - {id: D107, area: "Services", name: "Smoke alarm missing or misplaced", photo: limited}

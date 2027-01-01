@@ -1,0 +1,19 @@
+# Acceptance targets, agreed by the product owner and the senior inspector.
+# The gate refuses to run while any value it needs is null. Do not fill one in
+# without their decision.
+agreed_by: null
+agreed_on: null            # YYYY-MM-DD
+
+min_instances: 50          # N: labelled golden boxes a class needs
+min_jobs: 8                # M: golden jobs the class must occur in
+min_random_jobs: 8         # randomly drawn golden jobs, for the false-suggestion rate
+recall_drop_tolerance: null  # largest allowed recall drop from fp32, e.g. 0.02 = 2 points
+
+# One entry per pilot class id. Shape (job_recall is optional):
+#   <class id>:
+#     tier: null
+#     recall:    {target: null, floor: null}     # floor: one-sided 95% lower bound
+#     precision: {target: null, floor: null}
+#     job_recall: {target: null, floor: null}
+#     false_suggestions_per_inspection: {target: null, ceiling: null}  # 95% upper bound
+classes: {}
