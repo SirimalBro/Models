@@ -2,7 +2,8 @@
 
 ## What this system is
 An assistant inside a building-inspection app used in Australia. It does two things:
-(a) suggests defects on inspection photos from a 79-class catalogue;
+(a) suggests defects on inspection photos from the catalogue in catalogue/data
+    (107 draft defects, which replace the 79 in the delivery plan);
 (b) turns flagged checklist items into hedged narrative blocks that reference the NCC,
     the Victorian Guide to Standards and Tolerances, and pointers to AS 4349.1.
 Every output is a suggestion. An inspector accepts, rejects or edits it.
@@ -18,7 +19,7 @@ Every output is a suggestion. An inspector accepts, rejects or edits it.
    neither allowed nor a named exception, stop and ask. Only a person adds an
    exception, with a reason and a date.
 2. One source of truth. catalogue/data/*.yaml defines classes, wording templates, area
-   agents and standards hints. Class ids never change. Generated assets
+   agents and standards hints. Class ids never change once the catalogue is approved. Generated assets
    (cvat_labels.json, WORDING_TEMPLATES.docx, id2label) are rebuilt with make_assets.py
    and never edited by hand.
 3. Standards text. Never write, paraphrase or invent clause text, clause numbers or

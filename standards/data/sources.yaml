@@ -1,0 +1,44 @@
+# Which edition of each source applies to a job.
+#
+# A person checks each "applies" row against the regulator's own page, then fills in
+# verified_by and verified_on. Until every row for a source and state is verified, the
+# answer for that state is "unknown". Dates below come from the delivery review document
+# and have NOT been checked.
+#
+# basis: the job date that decides.
+#   approval_date           building approval (NCC)
+#   contract_or_work_start  contract date, or work start when there is no contract (Guide)
+# effective_from: needed before a row can be verified. null means not yet known.
+# transition_until: last day on which the previous edition may also be used.
+
+sources:
+  - id: guide
+    title: Guide to Standards and Tolerances
+    publisher: Building and Plumbing Commission (Victoria)
+    status: permission_pending   # open | licensed | permission_pending | pointer_only
+    display_text: false
+    attribution: null            # wording to be agreed with the publisher
+    basis: contract_or_work_start
+    applies:
+      - {edition: "2015", jurisdiction: VIC, effective_from: null, effective_to: 2026-07-31, transition_until: null, verified_by: null, verified_on: null}
+      - {edition: "2026", jurisdiction: VIC, effective_from: 2026-08-01, effective_to: null, transition_until: null, verified_by: null, verified_on: null}
+
+  - id: ncc
+    title: National Construction Code
+    publisher: Australian Building Codes Board
+    status: permission_pending   # expected to be open under CC BY 4.0; a person confirms
+    display_text: false
+    attribution: null
+    basis: approval_date
+    applies:
+      - {edition: "2022", jurisdiction: VIC, effective_from: null, effective_to: 2026-04-30, transition_until: null, verified_by: null, verified_on: null}
+      - {edition: "2025", jurisdiction: VIC, effective_from: 2026-05-01, effective_to: null, transition_until: null, verified_by: null, verified_on: null}
+
+  - id: as4349.1
+    title: AS 4349.1
+    publisher: Standards Australia
+    status: pointer_only         # never store or show its text
+    display_text: false
+    attribution: null
+    basis: null
+    applies: []

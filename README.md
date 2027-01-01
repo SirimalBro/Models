@@ -3,9 +3,9 @@
 Suggests defects on building-inspection photos and drafts hedged report text. The rules
 for this repository are in [CLAUDE.md](CLAUDE.md).
 
-Built so far: the evaluation harness and promotion gate, and a draft defect catalogue that
-a senior inspector has not checked yet. There is no detector, matcher, standards library or
-app yet.
+Built so far: the evaluation harness and promotion gate, a draft defect catalogue that a
+senior inspector has not checked yet, and the rules for choosing a standards edition. There is
+no detector, matcher, clause text or app yet.
 
 ## Set up
 
@@ -73,3 +73,18 @@ Both are drafts. `inspection_assistant.catalogue` maps an item to a defect only 
 has approved the catalogue and checked that row. The items came from
 `tools/extract_checklist.py`, which reads headings only. The templates themselves stay out of
 this repository, because they hold names and contact details.
+
+## Standards: which edition applies
+
+`inspection_assistant.standards` answers two questions:
+
+- `applicable_edition(source, state, dates)` returns one edition, `either` (a transition
+  period), `not_held` (older than every edition held) or `unknown`, always with a reason.
+- `compare(tolerance, measurement, ...)` returns `within` or `outside` only when the edition,
+  time limit, unit and measuring method all fit. Otherwise it returns no result and says why.
+
+`standards/data/sources.yaml` holds the edition dates. They are unverified, so every answer is
+`unknown` until a person checks each row against the regulator's page. `tolerances.csv` is
+empty: figures come from a person, with a clause and an edition.
+
+Not built yet: loading clause text, looking up a clause, and removing a source on request.
